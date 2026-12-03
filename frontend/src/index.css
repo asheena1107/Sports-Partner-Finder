@@ -1,0 +1,52 @@
+:root {
+  --turf: #17382b;
+  --turf-light: #21503d;
+  --pitch: #1f6f4a;
+  --pitch-dark: #185a3c;
+  --ball: #d8e83b;
+  --chalk: #f3f4ef;
+  --card: #ffffff;
+  --line: #dfe2d8;
+  --ink: #1b2420;
+  --muted: #5f6b64;
+  --danger: #b3382c;
+  --warn-bg: #fbf1cf;
+  --warn-ink: #7a5b00;
+  --ok-bg: #dff1e6;
+  --ok-ink: #17623d;
+  --bad-bg: #f8e0dc;
+  --bad-ink: #8c2b20;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Barlow', system-ui, sans-serif;
+  background: var(--chalk);
+  color: var(--ink);
+  line-height: 1.5;
+}
+
+h1,
+h2,
+h3 {
+  font-family: 'Barlow Condensed', 'Barlow', sans-serif;
+  letter-spacing: 0.01em;
+  line-height: 1.1;
+  margin: 0;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid var(--ball);
+  outline-offset: 2px;
+}
